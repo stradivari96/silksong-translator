@@ -82,27 +82,24 @@ const ClockIcon = () => (
 );
 
 const VersionBadge = ({ latest, count, canOpen, onClick }) => {
-  let label, cls, title;
-  if (latest.isLatest) {
-    const isNew = latest.type === "added";
-    label = `${isNew ? "NEW" : "CHANGED"} · ${latest.version}`;
-    cls = isNew
+  const label = latest.version;
+  const isNew = latest.type === "added";
+  // Same badge everywhere; colour says what happened: green = new in latest
+  // patch, amber = changed in latest patch, gray = changed in an older patch.
+  const cls = !latest.isLatest
+    ? "bg-gray-200 text-gray-600 dark:bg-gray-700 dark:text-gray-300"
+    : isNew
       ? "bg-green-600 text-white dark:bg-green-700"
       : "bg-amber-500 text-black dark:bg-amber-600 dark:text-white";
-    title = `${isNew ? "Added" : "Changed"} in ${latest.version}`;
-  } else {
-    label = latest.version;
-    cls = "bg-gray-200 text-gray-600 dark:bg-gray-700 dark:text-gray-300";
-    title = `Last changed in ${latest.version} (${latest.date})${
-      count > 1 ? ` · ${count} changes` : ""
-    }`;
-  }
+  const title = `${isNew ? "Added" : "Last changed"} in ${latest.version} (${latest.date})${
+    count > 1 ? ` · ${count} changes` : ""
+  }`;
 
-  const base = `shrink-0 inline-flex items-center gap-1 text-[11px] font-semibold leading-none px-1.5 py-1 rounded ${cls}`;
+  const base = `ml-auto max-w-full min-w-0 inline-flex items-center gap-1 text-[11px] font-semibold leading-none px-1.5 py-1 rounded ${cls}`;
   const content = (
     <>
-      {!latest.isLatest && <ClockIcon />}
-      {label}
+      <span className="shrink-0"><ClockIcon /></span>
+      <span className="truncate">{label}</span>
     </>
   );
 
@@ -148,7 +145,7 @@ const ResultCard = ({ lang, text, index, searchQuery, history, textKey }) => {
   return (
     <div className="flex-grow sm:w-1/2 md:w-1/3 lg:w-1/4 px-2 py-2">
       <div className="bg-gray-100 dark:bg-gray-800 rounded px-2 py-2 shadow h-full">
-        <div className="flex flex-row items-center gap-1">
+        <div className="flex flex-row flex-wrap items-center gap-1">
           <div
             role="button"
             tabIndex={0}
