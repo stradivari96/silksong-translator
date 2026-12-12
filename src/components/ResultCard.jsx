@@ -1,6 +1,7 @@
 import { useState, useId } from "react";
 import { FlagSpan } from "./Flags";
 import { normalize } from "../utils";
+import HistoryModal from "./HistoryModal";
 
 const getHighlightedText = (text, highlight) => {
   if (!highlight) return text;
@@ -73,13 +74,69 @@ const getHighlightedText = (text, highlight) => {
   return parts.length > 0 ? parts : text;
 };
 
-const ResultCard = ({ lang, text, index, searchQuery }) => {
+const ClockIcon = () => (
+  <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+    <circle cx="8" cy="8" r="6.2" />
+    <path d="M8 4.6V8l2.4 1.6" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+const VersionBadge = ({ latest, count, canOpen, onClick }) => {
+  let label, cls, title;
+  if (latest.isLatest) {
+    const isNew = latest.type === "added";
+    label = `${isNew ? "NEW" : "CHANGED"} · ${latest.version}`;
+    cls = isNew
+      ? "bg-green-600 text-white dark:bg-green-700"
+      : "bg-amber-500 text-black dark:bg-amber-600 dark:text-white";
+    title = `${isNew ? "Added" : "Changed"} in ${latest.version}`;
+  } else {
+    label = latest.version;
+    cls = "bg-gray-200 text-gray-600 dark:bg-gray-700 dark:text-gray-300";
+    title = `Last changed in ${latest.version} (${latest.date})${
+      count > 1 ? ` · ${count} changes` : ""
+    }`;
+  }
+
+  const base = `shrink-0 inline-flex items-center gap-1 text-[11px] font-semibold leading-none px-1.5 py-1 rounded ${cls}`;
+  const content = (
+    <>
+      {!latest.isLatest && <ClockIcon />}
+      {label}
+    </>
+  );
+
+  if (!canOpen) {
+    return (
+      <span className={base} title={title}>
+        {content}
+      </span>
+    );
+  }
+  return (
+    <button
+      type="button"
+      className={`${base} cursor-pointer hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500`}
+      title={`${title} — see what changed`}
+      onClick={onClick}
+    >
+      {content}
+    </button>
+  );
+};
+
+const ResultCard = ({ lang, text, index, searchQuery, history, textKey }) => {
   const [showAlert, setShowAlert] = useState(false);
+  const [historyOpen, setHistoryOpen] = useState(false);
   const uniqueId = useId();
 
   // Preserve the legacy ID for the first item if strictly needed by external CSS/JS,
   // otherwise fallback to a unique ID.
   const divId = index === 0 ? "fkrc-checkbox" : uniqueId;
+
+  const latest = history?.[history.length - 1];
+  const canOpen = Boolean(history?.some((h) => h.old != null));
+  const showBadge = latest && (latest.isLatest || canOpen);
 
   const handleCopy = () => {
     navigator.clipboard.writeText(text).then(() => {
@@ -91,27 +148,46 @@ const ResultCard = ({ lang, text, index, searchQuery }) => {
   return (
     <div className="flex-grow sm:w-1/2 md:w-1/3 lg:w-1/4 px-2 py-2">
       <div className="bg-gray-100 dark:bg-gray-800 rounded px-2 py-2 shadow h-full">
-        <div
-          role="button"
-          tabIndex={0}
-          id={divId}
-          className="focus:outline-none hover:bg-gray-400 hover:text-black text-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white cursor-pointer px-2 rounded flex flex-row"
-          onClick={handleCopy}
-          onKeyDown={(e) => {
-            if (e.key === "Enter" || e.key === " ") {
-              handleCopy();
-            }
-          }}
-        >
-          <FlagSpan value={lang} />
-          <p className="px-1 whitespace-pre">
-            {showAlert ? "Copied!   " : "Copy text"}
-          </p>
+        <div className="flex flex-row items-center gap-1">
+          <div
+            role="button"
+            tabIndex={0}
+            id={divId}
+            className="focus:outline-none hover:bg-gray-400 hover:text-black text-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white cursor-pointer px-2 rounded flex flex-row flex-grow"
+            onClick={handleCopy}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                handleCopy();
+              }
+            }}
+          >
+            <FlagSpan value={lang} />
+            <p className="px-1 whitespace-pre">
+              {showAlert ? "Copied!   " : "Copy text"}
+            </p>
+          </div>
+          {showBadge && (
+            <VersionBadge
+              latest={latest}
+              count={history.length}
+              canOpen={canOpen}
+              onClick={() => setHistoryOpen(true)}
+            />
+          )}
         </div>
         <p className="px-2 py-2 break-words" style={{ whiteSpace: "pre-line" }}>
           {getHighlightedText(text, searchQuery)}
         </p>
       </div>
+      {canOpen && (
+        <HistoryModal
+          open={historyOpen}
+          onClose={() => setHistoryOpen(false)}
+          lang={lang}
+          textKey={textKey}
+          history={history}
+        />
+      )}
     </div>
   );
 };

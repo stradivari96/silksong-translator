@@ -1,11 +1,15 @@
 import { useState } from "react";
 import ResultCard from "./ResultCard";
+import { useHistoryIndex } from "../history";
 
 const TextResults = ({ values, searchQuery, variableName, allTranslations }) => {
   const [showCopyMessage, setShowCopyMessage] = useState(false);
   const [isCollapsed, setIsCollapsed] = useState(true);
+  const historyIndex = useHistoryIndex(Boolean(values && values.length > 0));
 
   if (!values || values.length === 0) return null;
+
+  const keyHistory = historyIndex?.get(variableName);
 
   const cards = [...values]
     .sort()
@@ -16,6 +20,8 @@ const TextResults = ({ values, searchQuery, variableName, allTranslations }) => 
         text={text}
         index={i}
         searchQuery={searchQuery}
+        history={keyHistory?.[lang]}
+        textKey={variableName}
       />
     ));
 
