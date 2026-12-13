@@ -15,7 +15,7 @@ const TextResults = ({ values, searchQuery, variableName, allTranslations }) => 
     .sort()
     .map(([lang, text], i) => (
       <ResultCard
-        key={lang + text}
+        key={`${variableName}-${lang}`}
         lang={lang}
         text={text}
         index={i}
