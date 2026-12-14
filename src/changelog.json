@@ -1,5 +1,887 @@
 [
   {
+    "commit": "c829d20",
+    "date": "2026-12-14",
+    "message": "1.1.33404",
+    "changes": [
+      {
+        "key": "BAY_GREETER_AFTER_ASSAULT_REPEAT",
+        "lang": "EN",
+        "type": "modified",
+        "old": "What fearsome fiends they be! Them Bluebloods and their hooks’ll bring an end to us all.\n\nIf you ever do set about endin’em, miss, we’d all be wishin’ yer fortune, even if it seems a hopeless task.",
+        "new": "What fearsome fiends they be! Them Bluebloods and their hooks’ll bring an end to us all.\n\nIf ye ever do set about endin’em, miss, we’d all be wishin’ yer fortune, even if it seems a hopeless task."
+      },
+      {
+        "key": "BAY_GREETER_AFTER_ASSAULT_REPEAT2",
+        "lang": "EN",
+        "type": "modified",
+        "old": "Them Bluebloods and their hooks’ll bring an end to us all.\n\nIf you ever do set about endin’em, miss, we’d all be wishin’ yer fortune, even if it seems a hopeless task.",
+        "new": "Them Bluebloods and their hooks’ll bring an end to us all.\n\nIf ye ever do set about endin’em, miss, we’d all be wishin’ yer fortune, even if it seems a hopeless task."
+      },
+      {
+        "key": "BAY_GREETER_BOATBUG_MISSING",
+        "lang": "EN",
+        "type": "modified",
+        "old": "Oi! What’s this? Where’s our Boatbug? Saw her headin’ out with ye, but look now! Ye’s back safe and she’s still missin’!\n\nI can say, at least, we made it safely together to Gamorga’s shore. The underside of the island provided me a vessel of my own, and I had hoped on returning here I would find your Boatbug safe. \n\nHope! Hope ain’t nothin’! It’s less than salt! I wager ye anythin’ she’s long dead by now! Big shell like that means rich pickin’s for all the scavengin’ seabugs out there at least.",
+        "new": "Oi! What’s this? Where’s our Boatbug? Saw her headin’ out with ye, but look now! Ye’s back on shore and she’s still missin’!\n\nI can say, at least, we made it together to Gamorga’s shore. The underside of the island provided me a vessel of my own, and I had hoped on returning here I would find your Boatbug safe. \n\nHope! Hope ain’t nothin’! It’s less than salt! I wager ye anythin’ she’s long dead by now! Big shell like that means rich pickin’s for all the scavengin’ seabugs out there at least."
+      }
+    ]
+  },
+  {
+    "commit": "f6d34ed",
+    "date": "2026-12-12",
+    "message": "Fix collisions",
+    "changes": [
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Dein Magen leer, so greif zur Stange ...",
+        "new": "Warten und zuschlagen ..."
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Trink vom Salz und sei nicht bange ...",
+        "new": "Beobachte den Strom ..."
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Lass Panzer an der See zerschell’n!",
+        "new": "Schwimme weit ..."
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Wiege und Grab sind die wogenden Well’n!",
+        "new": "Tauche tief ..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Stürme und Raubfahrer ...",
+        "new": "Schimmerndes Licht ..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Verstecken und hoffen ...",
+        "new": "Schaukelt grün ..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Diese wütenden Wellen ...",
+        "new": "Still und andächtig ..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Was bleibt ehrlichen Käfern ...?",
+        "new": "Unsere Höhlen!"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Krüstlein, Krüstlein! Bring sie mir!",
+        "new": "... Ruhm ..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Schätze, Schätze! Gib sie mir!",
+        "new": "... Verloren ..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Haken, Haken! Weg von mir!",
+        "new": "... Grollend ..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Alles, alles! Gehört mir!",
+        "new": "... Die See ..."
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "ES",
+        "type": "modified",
+        "old": "Si el hambre aprieta, coge una caña...",
+        "new": "Espera y golpea..."
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "ES",
+        "type": "modified",
+        "old": "La esperanza es salada para todos...",
+        "new": "Vigila las corrientes..."
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "ES",
+        "type": "modified",
+        "old": "¡Rompeos la coraza! ¡Pagad el tributo!",
+        "new": "Nada lejos..."
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "ES",
+        "type": "modified",
+        "old": "¡Cuna y sepultura, la ola errante!",
+        "new": "Sumérgete en lo profundo..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "ES",
+        "type": "modified",
+        "old": "Tormentas y saqueadores...",
+        "new": "Luz resplandeciente..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "ES",
+        "type": "modified",
+        "old": "Escondites y esperanza...",
+        "new": "Verde cimbreante..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "ES",
+        "type": "modified",
+        "old": "Estas olas furiosas...",
+        "new": "Silencio, serenidad..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "ES",
+        "type": "modified",
+        "old": "¿Qué lugar para bichos honrados?...",
+        "new": "¡Nuestras cuevas!"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "ES",
+        "type": "modified",
+        "old": "¡Traedlas a mí! ¡Costrillas, costrillas!",
+        "new": "... Gloria..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "ES",
+        "type": "modified",
+        "old": "¡El tesoro es mío! ¡Pilla, pilla!",
+        "new": "... Perdida..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "ES",
+        "type": "modified",
+        "old": "¡Malditos garfios! ¡Cuchillas, cuchillas!",
+        "new": "... Furiosas..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "ES",
+        "type": "modified",
+        "old": "¡Todo para mí! ¡Maravilla, maravilla!",
+        "new": "... Aguas..."
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Si t’as faim, procure-toi un tisse-ligne...",
+        "new": "Attendre et attaquer..."
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "FR",
+        "type": "modified",
+        "old": "L’espoir a un goût de sel pour tous…",
+        "new": "Observer les courants..."
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Brisez vos carapaces ! Payez votre dû !",
+        "new": "Nager loin..."
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Les vagues sont notre berceau et notre tombe !",
+        "new": "Plonger dans les profondeurs..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Tempêtes et écumeurs…",
+        "new": "Lumière scintillante..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Rester caché et garder espoir…",
+        "new": "Verdure ondoyante..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Ces vagues déchaînées…",
+        "new": "Silencieuses et sereines..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Quel refuge pour les bestioles de sel honnêtes… ?",
+        "new": "Nos cavernes !"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Apporte-les-moi ! Croustilles, croustilles !",
+        "new": "... Gloire..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "FR",
+        "type": "modified",
+        "old": "À moi les trésors ! Chaparde, chaparde !",
+        "new": "... Perdue..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Maudits crochets ! Ils piquent, ils piquent !",
+        "new": "... En colère..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Tous à moi ! Fortunée, ça oui !",
+        "new": "... Les eaux salées..."
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Se hai la pancia vuota, prendi una canna...",
+        "new": "Attendi e colpisci..."
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Se vuoi sperare, un bicchiere salato tracanna...",
+        "new": "Osserva correnti..."
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Spezzatevi il carapace! Pagate il vostro tributo!",
+        "new": "Nuota al largo..."
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "IT",
+        "type": "modified",
+        "old": "L’onda è tutto, è la culla, è la tomba!",
+        "new": "Tuffati in fondo..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Tempeste e solcamari...",
+        "new": "Luce brillante..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Nascondiamoci e speriamo...",
+        "new": "Verde danzante..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Questi marosi furenti...",
+        "new": "Calme, serene..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "IT",
+        "type": "modified",
+        "old": "E noi insetti innocenti?...",
+        "new": "Le nostre caverne!"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Portateli a me! Gingilli crostosi!",
+        "new": "... Gloria..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Tesori miei, miei! Piglio io, piglio io!",
+        "new": "... Perduta..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Brutti uncinacci! Taglienti, affilati!",
+        "new": "... Furiosi..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "IT",
+        "type": "modified",
+        "old": "È tutto mio! Che sorte, che sorte!",
+        "new": "... I mari..."
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "JA",
+        "type": "modified",
+        "old": "腹が満たされぬなら、竿を持て…",
+        "new": "待ち…攻撃する…"
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "JA",
+        "type": "modified",
+        "old": "希望は塩水のようなもの…",
+        "new": "流れを見て…"
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "JA",
+        "type": "modified",
+        "old": "殻を打って働け！　カネを払え！",
+        "new": "遠くに泳ぎ…"
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "JA",
+        "type": "modified",
+        "old": "揺り籠、墓場、うねる波！",
+        "new": "深みに飛び込み…"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "JA",
+        "type": "modified",
+        "old": "嵐と海賊…",
+        "new": "輝く光…"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "JA",
+        "type": "modified",
+        "old": "隠れ続け、願い…",
+        "new": "揺れる緑…"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "JA",
+        "type": "modified",
+        "old": "この怒れる海…",
+        "new": "沈黙…穏やかな…"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "JA",
+        "type": "modified",
+        "old": "正直なムシの居場所はどこに？",
+        "new": "我らの洞穴…！"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "JA",
+        "type": "modified",
+        "old": "ワタシに持ってきて！　カタブツを！",
+        "new": "…栄光…"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "JA",
+        "type": "modified",
+        "old": "タカラはワタシのもの！　掴んで掴め！",
+        "new": "…喪失…"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "JA",
+        "type": "modified",
+        "old": "あの鉤爪！　鋭い！　鋭い！",
+        "new": "…怒り…"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "JA",
+        "type": "modified",
+        "old": "全部ワタシのもの！　ツイてる！　ツイてる！",
+        "new": "…海…"
+      },
+      {
+        "key": "SMEEBUG_SONG_06",
+        "lang": "JA",
+        "type": "modified",
+        "old": "我らは迷う…ああ、我らは迷う！",
+        "new": "我らは失われた…ああ、我らは失われた！"
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "KO",
+        "type": "modified",
+        "old": "배가 비었으면 낚싯대를 잡아라…",
+        "new": "기다리고 공격한다…"
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "KO",
+        "type": "modified",
+        "old": "희망은 누구에게나 짠 술이니…",
+        "new": "물살을 지켜본다..."
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "KO",
+        "type": "modified",
+        "old": "껍질을 깨라! 뱃삯을 내라!",
+        "new": "멀리까지 헤엄친다…"
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "KO",
+        "type": "modified",
+        "old": "요람과 무덤, 흔들리는 파도!",
+        "new": "깊이 잠수한다…"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "KO",
+        "type": "modified",
+        "old": "폭풍과 약탈꾼들…",
+        "new": "반짝이는 빛..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "KO",
+        "type": "modified",
+        "old": "숨어서 희망을 품고…",
+        "new": "흔들리는 초록빛…"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "KO",
+        "type": "modified",
+        "old": "이 성난 파도…",
+        "new": "고요, 평온..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "KO",
+        "type": "modified",
+        "old": "정직한 벌레들을 위한 자리는 어디에?…",
+        "new": "우리의 동굴!"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "KO",
+        "type": "modified",
+        "old": "내게 가져와! 산호, 산호들!",
+        "new": "...영광..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "KO",
+        "type": "modified",
+        "old": "보물은 내 차지니! 잡아채, 잡아채라!",
+        "new": "...상실..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "KO",
+        "type": "modified",
+        "old": "못된 갈고리 녀석들! 날카로워, 날카로워!",
+        "new": "...격노..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "KO",
+        "type": "modified",
+        "old": "모두 내 것이니! 행운, 행운이야!",
+        "new": "...바다..."
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Se ‘tá co’a barriga vazia, pegue uma vara...",
+        "new": "Aguarde e ataque..."
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Esperança é um grogue salgado pra todos...",
+        "new": "Observe as correntes..."
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "PT",
+        "type": "modified",
+        "old": "‘Rebentar suas carapaças! Paguem o preço!",
+        "new": "Nade para longe..."
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Berço e tumba, a onda incessante!",
+        "new": "Mergulhe até o fundo..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Tempestades e saqueadores...",
+        "new": "Luz brilhante..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Escondam-se e esperem...",
+        "new": "Verde ondulante..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Essas ondas furiosas...",
+        "new": "Silencioso, sereno..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Algum lugar para insetos honestos?...",
+        "new": "Nossas cavernas!"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Tragam todos para mim! Crosta, crosta!",
+        "new": "...Glória..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "PT",
+        "type": "modified",
+        "old": "O tesouro é meu! Pegar, pegar!",
+        "new": "...Perdida..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Ganchos perversos! Pontudo, pontudo!",
+        "new": "...Furiosos..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Tudo pra mim! Sorte, sorte!",
+        "new": "...Mares..."
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Коль в брюхе пусто – удилище хватай...",
+        "new": "Подождать – и ударить..."
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Надежда для всех чересчур солона на вкус...",
+        "new": "Следить за течениями..."
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Свой панцирь сломай, а дань отдай!",
+        "new": "Плыть далеко..."
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Бегущая волна – и колыбель, и могила твоя!",
+        "new": "Нырять глубоко..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Штормы и разбойники...",
+        "new": "Мерцает свет..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Прячься и надейся...",
+        "new": "Качается зелень..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Эти гневные волны...",
+        "new": "Тишь и покой..."
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Куда податься честным жукам?..",
+        "new": "Наши пещеры!"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Несите их мне! Корочки, корочки!",
+        "new": "...Слава..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Моё сокровище! Хвать его, хвать!",
+        "new": "...Утрачен путь..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Мерзкие крючья! Острые, острые!",
+        "new": "...Яростные..."
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Всё это мне! Повезло, повезло!",
+        "new": "...Моря..."
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "肚子饿了，就抓起钓竿……",
+        "new": "伺机而战……"
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "希望是口咸水，个个都得咽……",
+        "new": "静观波澜……"
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "累垮了身子，还得交买路钱！",
+        "new": "遥遥游远……"
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "大海是坟墓，也是摇篮！",
+        "new": "深深下潜……"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "……风暴与劫掠者……",
+        "new": "粼粼之光……"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "……只能躲藏，只能盼望……",
+        "new": "绿波荡漾……"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "……滔天怒浪……",
+        "new": "寂静，安详……"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "……哪还有老实虫安身的地方？……",
+        "new": "洞窟吾乡！"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "快点拿来！甲壳货，硬邦邦！",
+        "new": "……荣光……"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "宝贝归我！爪子痒，爪子痒！",
+        "new": "……沦亡……"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "钩子真坏！钩尖亮，钩尖亮！",
+        "new": "……癫狂……"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "都是我的！运道旺，运道旺！",
+        "new": "……海洋……"
+      },
+      {
+        "key": "BAY_CREATURE_01",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "肚子餓了，就抓起釣竿……",
+        "new": "伺機而戰……"
+      },
+      {
+        "key": "BAY_CREATURE_02",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "希望是口鹹水，個個都得嚥……",
+        "new": "靜觀波瀾……"
+      },
+      {
+        "key": "BAY_CREATURE_03",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "累垮了身子，還得交買路錢！",
+        "new": "遙遙游遠……"
+      },
+      {
+        "key": "BAY_CREATURE_04",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "大海是墳墓，也是搖籃！",
+        "new": "深深下潛……"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_01",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "……風暴與劫掠者……",
+        "new": "粼粼之光……"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_02",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "……只能躲藏，只能盼望……",
+        "new": "綠波蕩漾……"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_03",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "……滔天怒浪……",
+        "new": "寂靜，安詳……"
+      },
+      {
+        "key": "BAY_DEEP_CREATURE_04",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "……哪還有老實蟲安身的地方？……",
+        "new": "洞窟吾鄉！"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_01",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "快點拿來！甲殼貨，硬邦邦！",
+        "new": "……榮光……"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_02",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "寶貝歸我！爪子癢，爪子癢！",
+        "new": "……淪亡……"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_03",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "鉤子真壞！鉤尖亮，鉤尖亮！",
+        "new": "……癲狂……"
+      },
+      {
+        "key": "BAY_PIRATE_BOSS_KELP_04",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "都是我的！運勢旺，運勢旺！",
+        "new": "……海洋……"
+      }
+    ]
+  },
+  {
     "commit": "3224d58",
     "date": "2026-12-12",
     "message": "Patch 1.1.33339",
