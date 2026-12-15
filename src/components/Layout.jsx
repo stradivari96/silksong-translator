@@ -68,7 +68,7 @@ const Layout = ({ children, darkMode, toggleDarkMode, page, setPage }) => {
             </svg>
           </a>
           Built by
-          <a className="font-normal mx-1" href="https://www.xiang.es/about">
+          <a className="font-normal mx-1" href="https://www.xiang.dev/about">
             Xiang Chen
           </a>
           | Patch 1.1.33404
