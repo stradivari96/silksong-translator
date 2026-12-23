@@ -80,3 +80,78 @@ export const diffText = (oldText, newText, lang = "EN") => {
   if (tail) parts.push({ type: "same", text: tail });
   return merge(parts);
 };
+
+// Below this share of unchanged text a passage counts as rewritten, and
+// word highlights would only be noise.
+const MIN_SIMILARITY = 0.4;
+
+const visibleLength = (text) => text.replace(/[\s\p{P}]/gu, "").length;
+
+// One side of a word diff as rows, one per line.
+const toRows = (parts, type) => {
+  const rows = [{ type, parts: [] }];
+  for (const p of parts) {
+    if (p.type !== "same" && p.type !== type) continue;
+    p.text.split("\n").forEach((text, i) => {
+      if (i > 0) rows.push({ type, parts: [] });
+      if (text) rows[rows.length - 1].parts.push({ type: p.type, text });
+    });
+  }
+  return rows;
+};
+
+const plainRows = (lines, type) =>
+  lines.map((text) => ({ type, parts: [{ type: "same", text }] }));
+
+const diffPassage = (removed, added, lang) => {
+  if (removed.length && added.length) {
+    const oldText = removed.join("\n");
+    const newText = added.join("\n");
+    const parts = diffText(oldText, newText, lang);
+    const same = parts.reduce((n, p) => (p.type === "same" ? n + visibleLength(p.text) : n), 0);
+    const longest = Math.max(visibleLength(oldText), visibleLength(newText));
+    if (same >= longest * MIN_SIMILARITY)
+      return [...toRows(parts, "removed"), ...toRows(parts, "added")];
+  }
+  return [...plainRows(removed, "removed"), ...plainRows(added, "added")];
+};
+
+// Line-level diff with the changed words marked inside each changed line.
+// Returns [{ type: "same" | "added" | "removed", parts }], where parts of type
+// "added" / "removed" are the words to highlight.
+export const diffLines = (oldText, newText, lang = "EN") => {
+  if (oldText == null) return plainRows((newText ?? "").split("\n"), "added");
+  if (newText == null) return plainRows(oldText.split("\n"), "removed");
+
+  const a = oldText.split("\n");
+  const b = newText.split("\n");
+  const m = a.length, n = b.length;
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i--)
+    for (let j = n - 1; j >= 0; j--)
+      dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+
+  const rows = [];
+  let removed = [], added = [];
+  const flush = () => {
+    rows.push(...diffPassage(removed, added, lang));
+    removed = [];
+    added = [];
+  };
+
+  let i = 0, j = 0;
+  while (i < m || j < n) {
+    if (i < m && j < n && a[i] === b[j]) {
+      flush();
+      rows.push(...plainRows([a[i]], "same"));
+      i++;
+      j++;
+    } else if (i < m && (j === n || dp[i + 1][j] >= dp[i][j + 1])) {
+      removed.push(a[i++]);
+    } else {
+      added.push(b[j++]);
+    }
+  }
+  flush();
+  return rows;
+};

@@ -1,56 +1,37 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { FlagSpan } from "./Flags";
+import { diffLines } from "../textDiff";
 import changelog from "../changelog.json";
 
 const LANGS = ["DE", "EN", "ES", "FR", "IT", "JA", "KO", "PT", "RU", "ZH", "ZH_TW"];
 
-const lcsDiff = (oldLines, newLines) => {
-  const m = oldLines.length, n = newLines.length;
-  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
-  for (let i = 1; i <= m; i++)
-    for (let j = 1; j <= n; j++)
-      dp[i][j] = oldLines[i-1] === newLines[j-1]
-        ? dp[i-1][j-1] + 1
-        : Math.max(dp[i-1][j], dp[i][j-1]);
-
-  const result = [];
-  let i = m, j = n;
-  while (i > 0 || j > 0) {
-    if (i > 0 && j > 0 && oldLines[i-1] === newLines[j-1]) {
-      result.unshift({ type: "context", line: oldLines[i-1] });
-      i--; j--;
-    } else if (j > 0 && (i === 0 || dp[i][j-1] >= dp[i-1][j])) {
-      result.unshift({ type: "added", line: newLines[j-1] });
-      j--;
-    } else {
-      result.unshift({ type: "removed", line: oldLines[i-1] });
-      i--;
-    }
-  }
-  return result;
-};
-
 const ROW = {
-  context: { bg: "", prefix: " ", prefixCls: "text-gray-400 select-none", textCls: "text-gray-700 dark:text-gray-300" },
-  removed: { bg: "bg-red-50 dark:bg-red-950/40", prefix: "-", prefixCls: "text-red-500 dark:text-red-400 select-none", textCls: "text-red-900 dark:text-red-200" },
-  added:   { bg: "bg-green-50 dark:bg-green-950/40", prefix: "+", prefixCls: "text-green-600 dark:text-green-400 select-none", textCls: "text-green-900 dark:text-green-200" },
+  same:    { bg: "", prefix: " ", prefixCls: "text-gray-400 select-none", textCls: "text-gray-700 dark:text-gray-300" },
+  removed: { bg: "bg-red-50 dark:bg-red-950/40", prefix: "-", prefixCls: "text-red-500 dark:text-red-400 select-none", textCls: "text-red-900 dark:text-red-200", mark: "bg-red-200 text-red-950 dark:bg-red-800/70 dark:text-red-50" },
+  added:   { bg: "bg-green-50 dark:bg-green-950/40", prefix: "+", prefixCls: "text-green-600 dark:text-green-400 select-none", textCls: "text-green-900 dark:text-green-200", mark: "bg-green-200 text-green-950 dark:bg-green-800/70 dark:text-green-50" },
 };
 
-const DiffBlock = ({ oldText, newText }) => {
-  const rows = oldText && newText
-    ? lcsDiff(oldText.split("\n"), newText.split("\n"))
-    : (oldText ?? newText).split("\n").map((line) => ({
-        type: oldText ? "removed" : "added", line,
-      }));
+const DiffBlock = ({ oldText, newText, lang }) => {
+  const rows = useMemo(() => diffLines(oldText, newText, lang), [oldText, newText, lang]);
 
   return (
     <>
-      {rows.map(({ type, line }, i) => {
+      {rows.map(({ type, parts }, i) => {
         const r = ROW[type];
         return (
-          <div key={i} className={`flex font-mono text-sm px-2 py-px ${r.bg}`}>
-            <span className={`mr-3 shrink-0 ${r.prefixCls}`}>{r.prefix}</span>
-            <span className={`whitespace-pre-wrap break-all ${r.textCls}`}>{line}</span>
+          <div key={i} className={`flex text-sm px-2 py-px ${r.bg}`}>
+            <span className={`w-2 mr-3 shrink-0 font-mono ${r.prefixCls}`}>{r.prefix}</span>
+            <span className={`min-w-0 whitespace-pre-wrap break-words ${r.textCls}`}>
+              {parts.map((p, k) =>
+                p.type === "same" ? (
+                  <span key={k}>{p.text}</span>
+                ) : (
+                  <mark key={k} className={`rounded ${r.mark}`}>
+                    {p.text}
+                  </mark>
+                ),
+              )}
+            </span>
           </div>
         );
       })}
@@ -71,7 +52,7 @@ const ChangeEntry = ({ change, onKeyClick }) => (
         {change.key}
       </button>
     </div>
-    <DiffBlock oldText={change.old ?? null} newText={change.new ?? null} />
+    <DiffBlock oldText={change.old ?? null} newText={change.new ?? null} lang={change.lang} />
   </div>
 );
 
