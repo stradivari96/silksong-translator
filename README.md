@@ -11,21 +11,22 @@ npm start
 
 ## Exporting assets
 
-```
-Remove-Item -Path ".\TextAsset\*.txt"
-Remove-Item -Path ".\DecodedText\*.txt"
-```
-
-Export all `TextAsset` using https://github.com/aelurum/AssetStudio.
-
-Run the following command to decrypt text assets and generate JSON files.
-```
-python decrypt_textassets.py
-```
+In Claude Code, `/update-assets` does the whole update. By hand:
 
 ```
-python generate_json.py
-python generate_changelog.py
+python -m venv venv
+venv/Scripts/python.exe -m pip install -r requirements.txt
+```
+
+Read the text from the installed game and generate the JSON. Pass the game folder to the first script if it isn't in the default Steam location.
+```
+venv/Scripts/python.exe extract_textassets.py
+venv/Scripts/python.exe generate_json.py
+```
+
+Commit `src/all_text.json`, then generate the changelog (it reads the git history).
+```
+venv/Scripts/python.exe generate_changelog.py
 ```
 
 Check build info at https://steamdb.info/app/1030300/patchnotes/
