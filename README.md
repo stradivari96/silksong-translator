@@ -33,15 +33,23 @@ Check build info at https://steamdb.info/app/1030300/patchnotes/
 
 ## Notes: finding unused text
 
-Tried in December 2026 and dropped (script + "maybe unused" badge). Hints in case it's picked up again:
+Tried twice in December 2026 and dropped: an automatic list ("maybe unused" badge) is too error-prone. Checking one suspicious key by hand does work.
 
-- Text keys are stored in plain text in `Hollow Knight Silksong_Data/StreamingAssets/aa/**/*.bundle`. Scanning the raw bytes for strings with a 4-byte length prefix takes under a minute. Trust the length, because the next byte can look like part of the key.
-- Use UnityPy with `FALLBACK_UNITY_VERSION` set (the version is in `globalgamemanagers`). Skip `.resS` and `.resource`.
-- Many keys are never stored whole:
+Why the automatic list fails:
+
+- Many keys are never stored whole, so "no reference" doesn't prove a text is unused:
   - Suffix added by the game: `_MAIN`/`_SUPER`/`_SUB` (Titles), `_01` (Song), `_NAME`/`_DESC` (Achievements).
   - Joined pieces: `FG_BOUNCE` + `_INTRO_FIRST`, `GARMOND_AID_MEET_` + variable.
   - Templates: `PINSMITH_UPGRADE_{0}_PRE`.
-- Result: about 135 of 6371 keys without any reference, e.g. `GROVE_DUNGEON_*`, `QUEST_SHININGCOGS_*`, `THREAD_MEMORY_CHEF_*`.
-- No reference doesn't prove it's unused: the C# code wasn't checked, and it probably requests `AutoSaveNames`, `CTRL_*`, `KEYBOARD_*`, `PS4_*`, etc.
-- A reference doesn't prove it's used: cut content is often still in the assets (`INV_NAME_SHININGCOG`, most of `Deprecated`). `ARCHITECT_SHOP_TITLE` is set on an active shop, but still says "13" instead of "12" in IT/KO/PT/RU.
-- To cross-check: https://hollowknight.wiki/w/Cut_Content_(Silksong)/Text (the dialogue is in collapsed sections).
+  - About 2000 of 6374 keys only match by a piece like these, and about 125 don't match at all in the assets or the C# code. Those 125 still include texts that are probably used, like `PINSMITH_UPGRADE_3_PRE`.
+- A reference doesn't prove a text is used. Test with the 68 keys that are only in the `Deprecated` sheet, which should all come out as unused: only 20 had no reference, 18 matched by a piece, and 30 are still set on objects, most of them active (e.g. `Lace Boss1`), which ask for them in their old sheet.
+
+How to check a single key:
+
+- Search it in `Hollow Knight Silksong_Data/StreamingAssets/aa/**/*.bundle` with UnityPy (`FALLBACK_UNITY_VERSION` set, the version is in `globalgamemanagers`). The whole game takes about 20 seconds with several processes, skipping the texture, audio, sprite and atlas bundles.
+- `read_typetree()` gives the component's field names. Check that the object and its parents are active, and which sheet it asks for.
+- Decompile `Managed/Assembly-CSharp.dll` with `ilspycmd` to see what the code does with that field, and follow it to the object that shows the text.
+
+Example: `ARCHITECT_SHOP_TITLE` is never shown. It's the `shopTitle` of the shop in `under_17`, and `ShopOwnerBase` copies it to the shop menu, but the menu's `Shop Title` object is inactive and nothing was found that activates it. This also explains why it still says "13" instead of "12" in IT/KO/PT/RU. The same goes for the titles of every shop with that menu (e.g. `SHOP_TITLE_CITY_MERCHANT`), but not for `THUNTER_ITEMS_TITLE` or `BOATSHOP_TITLE`, whose menu does show the title. Found by reading the assets and code, not checked in game.
+
+To cross-check: https://hollowknight.wiki/w/Cut_Content_(Silksong)/Text (the dialogue is in collapsed sections).
