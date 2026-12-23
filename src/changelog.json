@@ -1,5 +1,609 @@
 [
   {
+    "commit": "3da0c0e",
+    "date": "2026-12-23",
+    "message": "Patch 1.1.33502",
+    "changes": [
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "DE",
+        "type": "added",
+        "new": "... Erinnere dich ..."
+      },
+      {
+        "key": "COURIER_BAYQUEST_ACCEPTED",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Gute Herren, ich habe euren Wunsch unten von der Wand genommen. Ihr erzählt von einer alten Bucht, die einst mit Pharloom verbunden war?\n\nOh, ja-ja! Hast du sie je gehört, die alten Gesänge gesungen? Von dem gewaltigen, salzigen Meer? Von den Tapferkäfern, die ihre Geschätze nach Hause bringen?\n\nVor lang-langen Zeiten war ein Dorf dort an der Küste. Ein geschäftig-treibender Ort, wo allmögliche Schätze und Kostbarkeiten zu finden waren’s!\n\nDoch die Käfer, oh, sie haben’s die See verärgert! Und die See hat sie fluchend-verflucht! Die Höhlen haben’s sich verschlossen, und der Ort war fort. Für niemand mehr zu bereisen.\n\nSo war’s for eine Ewigkeit, heißt es. Aber! Gerüchte sind’s zu uns gekommen. Flauschig kleine Gerüchte auf flatternd kleinen Flügeln ...\n\nDort bei der Siedlung dieser Flöhe, auf dem bleich-bleichen See, dort haben sich versteckte Höhlen gefunden, wo Salz in der Luft sitzt! Gewiss führen sie hinunter zu diesem alten, vergessenen Ort!\n\nDiesen Ort zu finden, Kurierin, das wäre für uns alle gut. Wenn dort noch Käfer leben, können die Wege wieder geöffnet werden, und mehr Käfer noch gefunden, die Gerettung brauchen!\n\nEin gewaltiges Meer ... Von so etwas habe ich bisher nur in Geschichten gehört. Selbst durfte ich noch nie eines sehen.\n\nNun gut. Wenn meine Reise mich zurück zu der Flohsiedlung führt, werde ich mich bei Gelegenheit in den Höhlen in der Nähe umsehen. Womöglich findet sich dort dieser Ozean, der eurem Reich verloren ging.",
+        "new": "Gute Herren, ich habe euren Wunsch unten von der Wand genommen. Ihr erzählt von einer alten Bucht, die einst mit Pharloom verbunden war?\n\nOh, ja-ja! Hast du sie je gehört, die alten Gesänge gesungen? Von dem gewaltigen, salzigen Meer? Von den Tapferkäfern, die ihre Geschätze nach Hause bringen?\n\nVor lang-langen Zeiten war ein Dorf dort an der Küste. Ein geschäftig-treibender Ort, wo allmögliche Schätze und Kostbarkeiten zu finden waren’s!\n\nDoch die Käfer, oh, sie haben’s die See verärgert! Und die See hat sie fluchend-verflucht! Die Höhlen haben’s sich verschlossen, und der Ort war fort. Für niemand mehr zu bereisen.\n\nSo war’s für eine Ewigkeit, heißt es. Aber! Gerüchte sind’s zu uns gekommen. Flauschig kleine Gerüchte auf flatternd kleinen Flügeln ...\n\nDort bei der Siedlung dieser Flöhe, auf dem bleich-bleichen See, dort haben sich versteckte Höhlen gefunden, wo Salz in der Luft sitzt! Gewiss führen sie hinunter zu diesem alten, vergessenen Ort!\n\nDiesen Ort zu finden, Kurierin, das wäre für uns alle gut. Wenn dort noch Käfer leben, können die Wege wieder geöffnet werden, und mehr Käfer noch gefunden, die Gerettung brauchen!\n\nEin gewaltiges Meer ... Von so etwas habe ich bisher nur in Geschichten gehört. Selbst durfte ich noch nie eines sehen.\n\nNun gut. Wenn meine Reise mich zurück zu der Flohsiedlung führt, werde ich mich bei Gelegenheit in den Höhlen in der Nähe umsehen. Womöglich findet sich dort dieser Ozean, der eurem Reich verloren ging."
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "DE",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "DE",
+        "type": "added",
+        "new": "Zusätzliche Streichinstrumente"
+      },
+      {
+        "key": "CREDITS_TECH_DIRECT",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Technischer Leiter",
+        "new": "Technische Leiterin"
+      },
+      {
+        "key": "NOTE_WOODTOCK_SMALL",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Sie stellen zwar keine Bedrohung dar, doch ihr mutierter Panzer verstört mich nichtsdestominder. Sowohl ihre Gestalt wie auch diese Subtanz haben etwas unbestreitbar Falsches an sich.",
+        "new": "Sie stellen zwar keine Bedrohung dar, doch ihr mutierter Panzer verstört mich nichtsdestominder. Sowohl ihre Gestalt wie auch diese Substanz haben etwas unbestreitbar Falsches an sich."
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "DE",
+        "type": "modified",
+        "old": "Chirurgischer Bericht.\n\nDas kränkelnde Kind hat unsere heilige Fürsorge verweigert. Ihr Verstand und Panzer verschließen sich weiterhin in sündiger Stille.\n\nSubjekt für unrein erklärt. Seide unbrauchbar. Zur Vernichtung verurteilt.",
+        "new": "Chirurgischer Bericht.\n\n„Das kränkelnde Kind hat unsere heilige Fürsorge verweigert. Ihr Verstand und Panzer verschließen sich weiterhin in sündiger Stille.\n\nSubjekt für unrein erklärt. Seide unbrauchbar. Zur Vernichtung verurteilt.“"
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "EN",
+        "type": "added",
+        "new": "...Remember..."
+      },
+      {
+        "key": "BAY_GREETER_AFTER_ASSAULT",
+        "lang": "EN",
+        "type": "modified",
+        "old": "Crivens! By me sorry shell! The Bluebloods, striking even us!\n\nBut then to see it close, a bug alive able to stand against’em! Mighty fierce ye seemed, miss, and a mercy for us here that ye arrived in time.\n\nThose scourers have been cowed for the moment, but their numbers remain, and their captain still displays significant strength.\n\nFor all in this bay, If I ever again have a chance to stand before him, I will end his reign for good.",
+        "new": "Crivens! By me sorry shell! The Bluebloods, striking even us!\n\nBut then to see it close, a bug alive able to stand against’em! Mighty fierce ye seemed, miss, and a mercy for us here that ye arrived in time.\n\nThose scourers have been cowed for the moment, but their numbers remain, and their captain still displays significant strength.\n\nFor all in this bay, if I ever again have a chance to stand before him, I will end his reign for good."
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "EN",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "EN",
+        "type": "added",
+        "new": "Additional Strings"
+      },
+      {
+        "key": "GRINDLE_CITADEL_SLAP_1",
+        "lang": "EN",
+        "type": "modified",
+        "old": "Hoy, you been creepin’ around this dusty old place for while then, eh? You must be carryin’ a lot of goodies with you! Let a poor old snitchfly ‘ave a quick look!",
+        "new": "Hoy, you been creepin’ around this dusty old place for a while then, eh? You must be carryin’ a lot of goodies with you! Let a poor old snitchfly ‘ave a quick look!"
+      },
+      {
+        "key": "LACE_CITADEL_MEET_BATTLE_SKIPPED",
+        "lang": "EN",
+        "type": "modified",
+        "old": "What’s this? The spider arrives at last, here to stand acquiver at our startling Citadel.\n\nPale child, you return only to mock? Your lands have yet to prove my match. This sleeping Citadel shall be no different.\n\nSpider, dear. Why must you remain so distressingly... optimistic? The power that waits above, you cannot conceive, her who would snuff that hope with barely a glance.\n\nFool child. You still think me blind to the form of your liege? Having come this far?\n\nThis land’s grandeur, the devotion of its bugs, and the curse that befalls them. The signs are clear.\n\nYour kingdom is in the thrall of a creature beyond bug, one of that higher caste.\n\nWhatever its desire for my Silk and my shell, it shall find I’m quite attached to both.",
+        "new": "What’s this? The spider arrives at last, here to stand aquiver at our startling Citadel.\n\nPale child, you return only to mock? Your lands have yet to prove my match. This sleeping Citadel shall be no different.\n\nSpider, dear. Why must you remain so distressingly... optimistic? The power that waits above, you cannot conceive, her who would snuff that hope with barely a glance.\n\nFool child. You still think me blind to the form of your liege? Having come this far?\n\nThis land’s grandeur, the devotion of its bugs, and the curse that befalls them. The signs are clear.\n\nYour kingdom is in the thrall of a creature beyond bug, one of that higher caste.\n\nWhatever its desire for my Silk and my shell, it shall find I’m quite attached to both."
+      },
+      {
+        "key": "MQ_BAY_CREST_PT2_DESC",
+        "lang": "EN",
+        "type": "modified",
+        "old": "Solve the scourer’s clues and discover the Bluebloods’ base.\n\nFour chimes shall sound the way.\n\nTwo strikes above the landward isle.\nThree peels beside the highest shell.\nOne sharp within the spikecrust nest.\nLast call at edge where salt beats shore.",
+        "new": "Solve the scourer’s clues and discover the Bluebloods’ base.\n\nFour chimes shall sound the way.\n\nTwo strikes above the landward isle.\nThree peals beside the highest shell.\nOne sharp within the spikecrust nest.\nLast call at edge where salt beats shore."
+      },
+      {
+        "key": "PIRATES_WAY_NOTE",
+        "lang": "EN",
+        "type": "modified",
+        "old": "For those who seek to join our scouring, four chimes shall sound the way.\n\nTwo strikes above the landward isle.\nThree peels beside the highest shell.\n\nOne sharp within the spikecrust nest.\nLast call at edge where salt beats shore.\n\nThat those deserved may spy our light, cast atop this ocean dark.",
+        "new": "For those who seek to join our scouring, four chimes shall sound the way.\n\nTwo strikes above the landward isle.\nThree peals beside the highest shell.\n\nOne sharp within the spikecrust nest.\nLast call at edge where salt beats shore.\n\nThat those deserved may spy our light, cast atop this ocean dark."
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "EN",
+        "type": "modified",
+        "old": "Surgeon’s report.\n\nThe infirmed child has denied our holy ministrations. Her mind and shell remain locked in sinful silence.\n\nSubject deemed impure. Silk unsalvageable. Termination decreed.",
+        "new": "Surgeon’s report.\n\n“The infirmed child has denied our holy ministrations. Her mind and shell remain locked in sinful silence.\n\nSubject deemed impure. Silk unsalvageable. Termination decreed.”"
+      },
+      {
+        "key": "SMEEBUG_FORT_MEET_3",
+        "lang": "EN",
+        "type": "modified",
+        "old": "If your master is here, I would see him, sir. Our previous meeting was cut sadly short.\n\nArr! Well ye’s come too late, young’un. Returned recent, he did, with treasure in tow, chuffed as he’s been in many a tide.\n\nNow he’s left again, ain’t he. Headed back out upon the waves, with vigor renewed as I’s not often seen.\n\nIf not your master, I am seeking a significant shell, one your master deemed worthy of reverence.\n\nA shell? Aye, that there’s the treasure he brought. Seemed once of some esteem that bug, and not just revered! Feared they was! Even by this thick-thinkin’ lot.\n\nSee it for yerself. Pay yer own respects, if ye care. The shell’s restin’ up there above, and another visitor couldn’t hurt, aye?",
+        "new": "If your master is here, I would see him, sir. Our previous meeting was cut sadly short.\n\nArr! Well ye’s come too late, young’un. Returned recent, he did, with treasure in tow, chuffed as he’s been in many a tide.\n\nNow he’s left again, ain’t he. Headed back out upon the waves, with vigour renewed as I’s not often seen.\n\nIf not your master, I am seeking a significant shell, one your master deemed worthy of reverence.\n\nA shell? Aye, that there’s the treasure he brought. Seemed once of some esteem that bug, and not just revered! Feared they was! Even by this thick-thinkin’ lot.\n\nSee it for yerself. Pay yer own respects, if ye care. The shell’s restin’ up there above, and another visitor couldn’t hurt, aye?"
+      },
+      {
+        "key": "THREAD_MEMORY_BAY_MANSION_PAINTER_02",
+        "lang": "EN",
+        "type": "modified",
+        "old": "Your soul remembered..",
+        "new": "Your soul remembered..."
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "ES",
+        "type": "added",
+        "new": "... Recordar..."
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "ES",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "ES",
+        "type": "added",
+        "new": "Instrumentos de cuerda adicionales"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "ES",
+        "type": "modified",
+        "old": "Informe de la cirujana.\n\nLa niña enferma ha rechazado nuestros sagrados cuidados. Su mente y coraza permanecen encerrados en un silencio pecaminoso.\n\nSujeto considerado impuro. Seda irrecuperable. Decretado su exterminio.",
+        "new": "Informe de la cirujana.\n\n“La niña enferma ha rechazado nuestros sagrados cuidados. Su mente y coraza permanecen encerrados en un silencio pecaminoso.\n\nSujeto considerado impuro. Seda irrecuperable. Decretado su exterminio”."
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "FR",
+        "type": "added",
+        "new": "… Souviens-toi…"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "FR",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "FR",
+        "type": "added",
+        "new": "Instruments à Cordes Supplémentaires"
+      },
+      {
+        "key": "CREDITS_TECH_DIRECT",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Directeur Technique",
+        "new": "Directrice Technique"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "FR",
+        "type": "modified",
+        "old": "Rapport chirurgical.\n\nL’enfant infirme a rejeté nos soins sacrés. Son esprit et sa carapace persistent dans un silence coupable.\n\nSujet déclaré impur. Soie irrécupérable. Exécution ordonnée.",
+        "new": "Rapport chirurgical.\n\n“L’enfant infirme a rejeté nos soins sacrés. Son esprit et sa carapace persistent dans un silence coupable.\n\nSujet déclaré impur. Soie irrécupérable. Exécution ordonnée.”"
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "IT",
+        "type": "added",
+        "new": "... Ricorda..."
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "IT",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "IT",
+        "type": "added",
+        "new": "Archi aggiuntivi"
+      },
+      {
+        "key": "CREDITS_TECH_DIRECT",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Direzione tecnica",
+        "new": "Direttrice Tecnica"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "IT",
+        "type": "modified",
+        "old": "Rapporto del chirurgo.\n\nLa giovane inferma ha rifiutato le nostre sacre cure. La sua mente e il suo carapace restano chiusi in silenzio peccaminoso.\n\nSoggetto giudicato impuro. Seta irrecuperabile. È decretata l’eliminazione.",
+        "new": "Rapporto del chirurgo.\n\n“La giovane inferma ha rifiutato le nostre sacre cure. La sua mente e il suo carapace restano chiusi in silenzio peccaminoso.\n\nSoggetto giudicato impuro. Seta irrecuperabile. È decretata l’eliminazione.”"
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "JA",
+        "type": "added",
+        "new": "…思い出せ…"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "JA",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "JA",
+        "type": "added",
+        "new": "ストリングスアシスト"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "JA",
+        "type": "modified",
+        "old": "外科医の報告。\n\nあの虚弱な子供は我々の聖なる助けを拒絶した。彼女の精神と殻は、依然として罪深き沈黙に閉じこめられている。\n\n患者は不純なり。\nシルクの回収は不可。\n排除せよ。",
+        "new": "外科医の報告。\n\n\"あの虚弱な子供は我々の聖なる助けを拒絶した。彼女の精神と殻は、依然として罪深き沈黙に閉じこめられている。\n\n患者は不純なり。\nシルクの回収は不可。\n排除せよ。\""
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "KO",
+        "type": "added",
+        "new": "...기억하라..."
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "KO",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "KO",
+        "type": "added",
+        "new": "추가 현악기"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "KO",
+        "type": "modified",
+        "old": "외과의의 보고서.\n\n병약한 아이가 우리의 신성한 치료를 거부했다. 아이의 정신과 껍질은 여전히 죄의 침묵에 갇혀 있다.\n\n대상 불순 판명. 실크 회복 불가. 처분 결정.",
+        "new": "외과의의 보고서.\n\n\"병약한 아이가 우리의 신성한 치료를 거부했다. 아이의 정신과 껍질은 여전히 죄의 침묵에 갇혀 있다.\n\n대상 불순 판명. 실크 회복 불가. 처분 결정.\""
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "PT",
+        "type": "added",
+        "new": "...Lembre-se..."
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "PT",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "PT",
+        "type": "added",
+        "new": "Cordas Adicionais"
+      },
+      {
+        "key": "CREDITS_MUSIC_WIND_BRASS",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Wind & Brass",
+        "new": "Instrumentos de Sopro"
+      },
+      {
+        "key": "CREDITS_TECH_DIRECT",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Diretor Técnico",
+        "new": "Diretora Técnica"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "PT",
+        "type": "modified",
+        "old": "Relatório da cirurgiã.\n\nA criança enferma recusou nossos cuidados sagrados. A mente e a carapaça dela permanecem trancadas em silêncio pecaminoso.\n\nPaciente considerada impura. Seda irrecuperável. Decretado o extermínio.",
+        "new": "Relatório da cirurgiã.\n\n“A criança enferma recusou nossos cuidados sagrados. A mente e a carapaça dela permanecem trancadas em silêncio pecaminoso.\n\nPaciente considerada impura. Seda irrecuperável. Decretado o extermínio.”"
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "RU",
+        "type": "added",
+        "new": "...Помнить..."
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "RU",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "RU",
+        "type": "added",
+        "new": "Дополнительные струнные"
+      },
+      {
+        "key": "CREDITS_MUSIC_WIND_BRASS",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Wind & Brass",
+        "new": "Духовые"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "RU",
+        "type": "modified",
+        "old": "Заключение хирурга.\n\nБольная девочка отказалась принять наши святые врачевания. Её разум и панцирь по-прежнему скованы греховным безмолвием.\n\nОбследуемая признана нечистой. Её шёлк спасти невозможно, в связи с чем предписано умерщвление.",
+        "new": "Заключение хирурга.\n\n«Больная девочка отказалась принять наши святые врачевания. Её разум и панцирь по-прежнему скованы греховным безмолвием.\n\nОбследуемая признана нечистой. Её шёлк спасти невозможно, в связи с чем предписано умерщвление»."
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "ZH",
+        "type": "added",
+        "new": "……铭记……"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "ZH",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "ZH",
+        "type": "added",
+        "new": "其他弦乐器"
+      },
+      {
+        "key": "HUNTER_FAN_HINT_MUCKMAGGOTS",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "在上面那些泥糊糊、脏兮兮的水池里，努努见过好多小虫子，扭着身子游来游去，浑身滑溜溜的。\n\n它们也得记进日志里，成虫姐姐！记录起来可简单啦！只要往它们住的水池子里丢个会爆炸的东西，很快就有好多滑溜溜的小家伙可以研究啦！",
+        "new": "在上面那些泥糊糊、脏兮兮的水池里，努努见过好多小虫子，扭着身子游来游去，浑身滑溜溜的。\n\n它们也得记进日志里，大姐姐！记录起来可简单啦！只要往它们住的水池子里丢个会爆炸的东西，很快就有好多滑溜溜的小家伙可以研究啦！"
+      },
+      {
+        "key": "INV_DESC_LOCKET_LURE",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "各式器具，用于在纺络水域投线捕虫。\n\n<size=95%>- 投线器饵具：用于吸引各类水生生物。\n- 熔岩饵：增重和加固过的器具，用来在熔岩湖里捕捉生物。\n- 蓝血饵：镶有宝石的坠饰，用于吸引被生质液浸染的生物。\n- 网具：用于收集和存放捕获的虫子。</size>",
+        "new": "各式器具，用于在纺络水域投线捕虫。\n\n<size=95%>- 投线器饵具：用于吸引各类水生生物。\n- 熔岩饵：增重和加固过的器具，用来在熔岩湖里捕捉生物。\n- 生命血饵：镶有宝石的坠饰，用于吸引被生质液浸染的生物。\n- 网具：用于收集和存放捕获的虫子。</size>"
+      },
+      {
+        "key": "INV_DESC_RB_CORALNUT",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "浑身覆满尖刺的甲壳虫。沿着河床游荡翻滚，直到找到合适的地方安顿下来，让甲壳逐渐长成。",
+        "new": "浑身覆满尖刺的硬壳虫。沿着河床游荡翻滚，直到找到合适的地方安顿下来，让甲壳逐渐长成。"
+      },
+      {
+        "key": "INV_NAME_LOCKET_LURE",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "蓝血饵",
+        "new": "生命血饵"
+      },
+      {
+        "key": "INV_NAME_RB_WHITEFLIT",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "芙蕾",
+        "new": "芙蕾尔"
+      },
+      {
+        "key": "MQ_BAY_CREST_PT2_DESC",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "解开劫掠者留下的谜题，找到蓝血帮的老巢。\n\n敲响四处悬铃，便知前路何在。\n\n靠近陆地的岛上，敲响两声。\n最高处的贝壳旁，敲响三声。\n尖壳筑成的巢穴，敲响一声。\n咸浪拍打的岸边，敲响最后一声。",
+        "new": "解开劫掠者留下的谜题，找到蓝血帮的老巢。\n\n按顺序敲响这里的四处悬铃，便知前路何在。\n\n靠近陆地的岛上，敲响两声。\n最高的贝壳旁边，敲响三声。\n尖壳筑成的巢穴，敲响一声。\n咸浪拍打的岸边，敲响最后一声。"
+      },
+      {
+        "key": "NAME_LIFEBLOOD_FLY",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "生质飞籽",
+        "new": "生命飞籽"
+      },
+      {
+        "key": "PIRATES_WAY_NOTE",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "想要加入我们劫掠者的行列，敲响四处悬铃，便知前路何在。\n\n靠近陆地的岛上，敲响两声。\n最高处的贝壳旁，敲响三声。\n\n尖壳筑成的巢穴，敲响一声。\n咸浪拍打的岸边，敲响最后一声。\n\n只有那些够格的虫子，才能望见我们投向漆黑大海的光芒。",
+        "new": "想要加入我们劫掠者的行列，按顺序敲响这里的四处悬铃，便知前路何在。\n\n靠近陆地的岛上，敲响两声。\n最高处贝壳旁边，敲响三声。\n\n尖壳筑成的巢穴，敲响一声。\n咸浪拍打的岸边，敲响最后一声。\n\n只有那些够格的虫子，才能望见我们投向漆黑大海的光芒。"
+      },
+      {
+        "key": "PIRATE_INTRO_2",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "听好了，我珍爱的同伴们！以钩子与鲜血为盟的同胞！看看潮水赐予我们的厚礼！先祖的遗骸终于寻回，如今重归亲族，能够安息了。\n\n还有这只从陆地来的小贼！竟想不劳而获，把我们敬爱的先祖据为己有。她将成为祭品，用来平息大海的怒火！\n\n虫子，立刻放开我，把我凭本事得来的遗骸还给我。与我为敌，你不会有好下场。\n\n唉，亲爱的，别这么不识好歹。都吊成这副可怜模样了，就别再说狠话了。\n\n小贼，死也要死得体面，为此欢呼吧！但愿这片凶险的大海将你迅速吞没，因为你的牺牲而餍足！",
+        "new": "听好了，我珍爱的同伴们！以钩子、爪子与鲜血为盟的同胞！看看潮水赐予我们的厚礼！先祖的遗骸终于寻回，如今重归亲族，能够安息了。\n\n还有这只从陆地来的小贼！竟想不劳而获，把我们敬爱的先祖据为己有。她将成为祭品，用来平息大海的怒火！\n\n虫子，立刻放开我，把那副无主的遗骸还给我。与我为敌，你不会有好下场。\n\n唉，亲爱的，别这么不识好歹。都吊成这副可怜模样了，就别再说狠话了。\n\n小贼，死也要死得体面，为此欢呼吧！但愿这片凶险的大海将你迅速吞没，因为你的牺牲而餍足！"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "医师报告。\n\n病弱的孩子拒绝领受我们神圣的救治。她的心智与躯壳仍然锁在罪孽的沉默中。\n\n判定对象不洁。无法回收丝线。裁定予以终结。",
+        "new": "医师报告。\n\n“病弱的孩子拒绝领受我们神圣的救治。她的心智与躯壳仍然锁在罪孽的沉默中。\n\n判定对象不洁。无法回收丝线。裁定予以终结。”"
+      },
+      {
+        "key": "SHERMA_CORAL_NOBENCH",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "红衣姑娘，看见面前这圣像了吗？我以前也见过类似的，是朝圣路上的好路标。\n\n只要我们对着它歌唱，神奇的圣椅就会从地里冒出来供我们歇息！多神奇啊！\n\n唤醒长椅的不是歌声，而是支付的念珠。\n\n没有念珠，圣椅就不会升起。我在纺络的路上遇到过相似的机关，这个王国从不轻易赐予安歇之地。",
+        "new": "红衣姑娘，看见面前这圣像了吗？我以前也见过类似的，是朝圣路上的好路标。\n\n只要我们对着它歌唱，神奇的圣椅就会从地里冒出来供我们歇息！多神奇啊！\n\n用歌声并不能唤醒圣椅，得付念珠才行。\n\n没有念珠，圣椅就不会升起。我在纺络的路上遇到过相似的机关，这个王国从不轻易赐予安歇之地。"
+      },
+      {
+        "key": "SHERMA_CORAL_NOBENCH_ALT",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "红衣姑娘，看见面前这圣像了吗？我以前也见过类似的，是朝圣路上的好路标。\n\n只要我们对着它歌唱，神奇的圣椅就会从地里冒出来供我们歇息！多神奇啊！\n\n唤醒长椅的恐怕不是歌声，而是支付的念珠。\n\n我在纺络的路上曾遇到过类似的机关，看来王国从不轻易赐予安歇之地。",
+        "new": "红衣姑娘，看见面前这圣像了吗？我以前也见过类似的，是朝圣路上的好路标。\n\n只要我们对着它歌唱，神奇的圣椅就会从地里冒出来供我们歇息！多神奇啊！\n\n用歌声恐怕不能唤醒圣椅，得付念珠才行。\n\n我在纺络的路上曾遇到过类似的机关，看来王国从不轻易赐予安歇之地。"
+      },
+      {
+        "key": "SMEEBUG_LODESTONE_DEATH",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "呼哧……呼哧……他下手……可真狠……\n\n老虫子，快说。磁石指向哪里？我还来得及赶在你家大王之前夺下宝物。\n\n呃……好……你还真是铁了心啊。孵育崖。那地方从前就是这么叫的。外海深处有一连串嶙峋的岛屿，群岛尽处就是那座高崖。\n\n你家大王的船队也会赶往那里。不过，他们的船又大又慢，而且未必能顺利解读磁石……\n\n没错，小家伙。你看得明白，也一定能追上他们……我知道……\n\n去吧，把宝物夺走。让这片海域不再受大王折磨，也让我……好好睡上一觉……",
+        "new": "呼哧……呼哧……他下手……可真狠……\n\n老虫子，快些告诉我。磁石指向哪里？我还来得及赶在你家大王之前夺下宝物。\n\n呃……好……你还真是铁了心啊。孵育崖。那地方从前就是这么叫的。外海深处有一连串嶙峋的岛屿，群岛尽处就是那座高崖。\n\n你家大王的船队也会赶往那里。不过，他们的船又大又慢，而且未必能顺利解读磁石……\n\n没错，小家伙。你看得明白，也一定能追上他们……我知道……\n\n去吧，把宝物夺走。让这片海域不再受大王折磨，也让我……好好睡上一觉……"
+      },
+      {
+        "key": "TROUPE_LEADER_GAMES_INTRO_REFUSE",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "团长，我没料到你要开庆典，而且现在我不能参加。\n\n啊啊，啊啊啊！太可惜了，太遗憾了！没有您这位挚友在场，我们要如何庆祝？",
+        "new": "团长，我不清楚你有何打算，眼下也无法参与。\n\n啊啊，啊啊啊！太可惜了，太遗憾了！没有您这位挚友在场，我们要如何庆祝？"
+      },
+      {
+        "key": "TUTORIAL_CREDIT_GAME",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "游戏开发",
+        "new": "游戏制作"
+      },
+      {
+        "key": "UI_MENU_EXTRA_SOS_DESC",
+        "lang": "ZH",
+        "type": "modified",
+        "old": "发售时间：2026 年 12 月\n\n航行于浩瀚古老的大海，探索海面与水下的世界。\n\n新区域 - 探访纺络那片被遗忘的大海，探索受风暴诅咒的岛屿、劫掠者盘踞的堡垒，以及覆满海藻的洞窟。\n\n新头目 - 与凶悍的海盗、水中强敌，以及来自海洋最深处的巨兽交战。\n\n新配乐 - 萦绕不绝的全新主题曲，以及高潮迭起、气势磅礴的战斗配乐。\n\n新纹章 - 驾驭远航者的力量。先刺穿对手，再使出撕裂斩击。\n\n新工具 - 一整套取材于海洋的新工具，充实你的工具箱。",
+        "new": "发售时间：2026 年 12 月\n\n航行于浩瀚古老的大海，探索海面与水下的世界。\n\n新区域 - 探访纺络那片被遗忘的大海，探索受风暴诅咒的岛屿、劫掠者盘踞的堡垒，以及覆满海藻的洞窟。\n\n新头目 - 与凶悍的海盗、水中强敌，以及来自海洋最深处的巨兽交战。\n\n新配乐 - 萦绕不绝的全新主题曲，高潮迭起、气势磅礴的战斗配乐。\n\n新纹章 - 驾驭远航者的力量。先刺穿对手，再使出撕裂斩击。\n\n新工具 - 一整套取材于海洋的新工具，充实你的工具箱。"
+      },
+      {
+        "key": "BAY_CHAPEL_SEAFARER_05",
+        "lang": "ZH_TW",
+        "type": "added",
+        "new": "……銘記……"
+      },
+      {
+        "key": "BAY_GREETER_BOATBUG_MISSING_LATE",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "喂，陸地來的爬蟲！你那艘新艇我可瞧見了，真夠氣派的！你倒還在這裡來來回回，我們的船蟲卻連個影子都沒有！\n\n我猜你們是碰上了什麼厲害的東西吧，連她那麼結實的身子都沒扛過去？我可沒怪你！外頭又是劫掠者，又是風暴，她還一門心思往外闖，這不就是找死嗎！\n\n至少我能確定，我們一同平安抵達了加莫加的海岸。我原本以為，回到這裡，就能見到你們的船蟲安然無恙。\n\n可惜，她至今未歸。雖然同行的時間不長，我卻見識過她的本領。我仍盼著她還活著。\n\n盼著！光盼著有什麼用！還不如一撮鹽！我敢打賭，她這會兒早死透了！她那麼大的個頭，至少夠外頭那些食腐的海蟲飽餐一頓了。",
+        "new": "喂，陸地來的爬蟲！你那艘新艇我可瞧見了，真夠氣派的！你倒還在這裡來來回回，我們的船蟲卻連個影子都沒有！\n\n我猜你們是碰上了什麼厲害的東西吧，連她那麼結實的身子都沒扛過去？我可沒怪你！外頭又是劫掠者，又是風暴，她還一門心思往外闖，這不就是找死嗎！\n\n至少我能確定，我們一同平安抵達了加莫加的海岸。我原本以為，回到這裡，就能見到你們的船蟲安然無恙。\n\n可惜，她至今未歸。雖然同行的時間不長，我卻見識過她的本領。我仍盼著她還活著。\n\n盼著！光盼著有什麼用！還不如一撮鹽！我敢打賭，她現在早死透了！她那麼大的個頭，至少夠外頭那些食腐的海蟲飽餐一頓了。"
+      },
+      {
+        "key": "BAY_GREETER_CAPTAIN_DEFEATED",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "先生，我一路追擊劫掠者的船隊，深入外海，最後在一座怪石嶙峋的孤島上，跟他們那個揮舞利鉤的首領一決高下。\n\n雖說那件寶物並沒有他們所期待的力量，但首領已經倒下，藍血幫再也不會來侵擾你們了。\n\n哎，我們早就猜到了。那海盜頭子的巨船燒起來的時候，火星都順著風飄過來了。我們一看就知道，準是你幹的。\n\n陸地來的爬蟲啊，你可真是做了件了不起的事。外頭說不定還有些殘兵敗將，不過沒了頭領，他們很快也就會各自散去了。\n\n總算能安穩歇上一會兒了……想想都覺得難得。我們大家能喘這口氣，全是託了你的福。多謝你了。",
+        "new": "先生，我一路追擊劫掠者的船隊，深入外海，最後在一座怪石嶙峋的孤島上，跟他們那個揮舞利鉤的首領一決高下。\n\n雖說那件寶物並沒有他們所期待的力量，但首領已經倒下，藍血幫再也不會來侵擾你們了。\n\n哎，我們早就猜到了。那海盜頭子的巨船燒起來的時候，火星都順著風飄過來了。我們一看就知道，準是你幹的。\n\n陸地來的爬蟲啊，你可真是做了件了不起的事。外頭說不定還有些殘兵敗將，不過沒了頭領，他們很快也就會各自散去了。\n\n總算能安穩歇上一會了……想想都覺得難得。我們大家能喘這口氣，全是託了你的福。多謝你了。"
+      },
+      {
+        "key": "BAY_GREETER_GIFT",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "等等，陸地來的爬蟲！能聽我說幾句嗎？你幫了我們這些海灣蟲子這麼多忙，早就超出了我們的指望。或許我們並不值得你費這麼多心。\n\n當初若不是鎮上的各位相救，我早已經葬身海底。我很高興能報答這份恩情。\n\n哎，你這份心意，我可沒少見識！自從你被海浪沖上岸，整個鎮子都感覺不一樣了。日子有了轉機，就連黑暗都像是被驅散了幾分。\n\n我們海灣蟲子平日都是各過各的，可前些時候，大家湊到一塊兒，給你做了件小禮物，一針一線，縫得很仔細。\n\n手藝好不好，我們不敢誇口，可大家都是實心實意地縫的。\n\n真不算什麼貴重東西，就盼你能找個好地方，把它掛起來。",
+        "new": "等等，陸地來的爬蟲！能聽我說幾句嗎？你幫了我們這些海灣蟲子這麼多忙，早就超出了我們的指望。或許我們並不值得你費這麼多心。\n\n當初若不是鎮上的各位相救，我早已經葬身海底。我很高興能報答這份恩情。\n\n哎，你這份心意，我可沒少見識！自從你被海浪沖上岸，整個鎮子都感覺不一樣了。日子有了轉機，就連黑暗都像是被驅散了幾分。\n\n我們海灣蟲子平日都是各過各的，可前些時候，大家湊到一起，給你做了件小禮物，一針一線，縫得很仔細。\n\n手藝好不好，我們不敢誇口，可大家都是實心實意地縫的。\n\n真不算什麼貴重東西，就盼你能找個好地方，把它掛起來。"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_NAME",
+        "lang": "ZH_TW",
+        "type": "added",
+        "new": "Budapest Scoring"
+      },
+      {
+        "key": "CREDITS_ADDITIONAL_STRINGS_TITLE",
+        "lang": "ZH_TW",
+        "type": "added",
+        "new": "其他弦樂器"
+      },
+      {
+        "key": "INV_DESC_LOCKET_LURE",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "各式器具，用於在紡絡水域投線捕蟲。\n\n- 投線器餌具：用來吸引各類水生生物。\n- 熔岩餌：加重並加固過的器具，用來在熔岩湖裡捕捉生物。\n- 藍血餌：鑲有寶石的墜飾，用來吸引被原質液浸染的生物。\n- 網具：用於蒐集和存放捕獲的蟲子。",
+        "new": "各式器具，用於在紡絡水域投線捕蟲。\n\n- 投線器餌具：用來吸引各類水生生物。\n- 熔岩餌：加重並加固過的器具，用來在熔岩湖裡捕捉生物。\n- 生命血餌：鑲有寶石的墜飾，用來吸引被原質液浸染的生物。\n- 網具：用於蒐集和存放捕獲的蟲子。"
+      },
+      {
+        "key": "INV_DESC_RB_CORALNUT",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "渾身覆滿尖刺的甲殼蟲。沿著河床遊蕩翻滾，直到找到合適的地方安頓下來，讓甲殼逐漸長成。",
+        "new": "渾身覆滿尖刺的硬殼蟲。沿著河床遊蕩翻滾，直到找到合適的地方安頓下來，讓甲殼逐漸長成。"
+      },
+      {
+        "key": "INV_NAME_LOCKET_LURE",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "藍血餌",
+        "new": "生命血餌"
+      },
+      {
+        "key": "INV_NAME_RB_WHITEFLIT",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "芙蕾",
+        "new": "芙蕾爾"
+      },
+      {
+        "key": "MQ_BAY_CREST_PT2_DESC",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "解開劫掠者留下的謎題，找到藍血幫的老巢。\n\n敲響四處懸鈴，便知前路何在。\n\n靠近陸地的島上，敲響兩聲。\n最高處的貝殼旁，敲響三聲。\n尖殼築成的巢穴，敲響一聲。\n鹹浪拍打的岸邊，敲響最後一聲。",
+        "new": "解開劫掠者留下的謎題，找到藍血幫的老巢。\n\n按順序敲響這裡的四處懸鈴，便知前路何在。\n\n靠近陸地的島上，敲響兩聲。\n最高的貝殼旁邊，敲響三聲。\n尖殼築成的巢穴，敲響一聲。\n鹹浪拍打的岸邊，敲響最後一聲。"
+      },
+      {
+        "key": "PIRATES_WAY_NOTE",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "想要加入我們劫掠者的行列，敲響四處懸鈴，便知前路何在。\n\n靠近陸地的島上，敲響兩聲。\n最高處的貝殼旁，敲響三聲。\n\n尖殼築成的巢穴，敲響一聲。\n鹹浪拍打的岸邊，敲響最後一聲。\n\n只有那些夠格的蟲子，才能望見我們投向漆黑大海的光芒。",
+        "new": "想要加入我們劫掠者的行列，按順序敲響這裡的四處懸鈴，便知前路何在。\n\n靠近陸地的島上，敲響兩聲。\n最高的貝殼旁邊，敲響三聲。\n\n尖殼築成的巢穴，敲響一聲。\n鹹浪拍打的岸邊，敲響最後一聲。\n\n只有那些夠格的蟲子，才能望見我們投向漆黑大海的光芒。"
+      },
+      {
+        "key": "PIRATE_INTRO_2",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "聽好了，我珍愛的同伴們！以鉤子與鮮血為盟的同胞！看看潮水賜予我們的厚禮！先祖的遺骸終於尋回，現在重歸親族，能夠安息了。\n\n還有這隻從陸上來的小賊！竟想不勞而獲，把我們敬愛的先祖據為己有。她將成為祭品，用來平息大海的怒火！\n\n蟲子，立刻放開我，把我憑本事得來的遺骸還給我。跟我為敵，你不會有好下場。\n\n唉，親愛的，別這麼不識好歹。都吊成這副可憐模樣了，就別再說狠話了。\n\n小賊，死也要死得體面，為此歡呼吧！但願這片凶險的大海將你迅速吞沒，因為你的犧牲而饜足！",
+        "new": "聽好了，我珍愛的同伴們！以鉤子、爪子與鮮血為盟的同胞！看看潮水賜予我們的厚禮！先祖的遺骸終於尋回，現在重歸親族，能夠安息了。\n\n還有這隻從陸上來的小賊！竟想不勞而獲，把我們敬愛的先祖據為己有。她將成為祭品，用來平息大海的怒火！\n\n蟲子，立刻放開我，把那副無主的遺骸還給我。跟我為敵，你不會有好下場。\n\n唉，親愛的，別這麼不識好歹。都吊成這副可憐模樣了，就別再說狠話了。\n\n小賊，死也要死得體面，為此歡呼吧！但願這片凶險的大海將你迅速吞沒，因為你的犧牲而饜足！"
+      },
+      {
+        "key": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "醫師報告。\n\n病弱的孩子拒絕領受我們神聖的救治。她的心智與軀殼仍然鎖在罪孽的沉默中。\n\n判定對象不潔。無法回收絲線。裁定予以終結。",
+        "new": "醫師報告。\n\n「病弱的孩子拒絕領受我們神聖的救治。她的心智與軀殼仍然鎖在罪孽的沉默中。\n\n判定對象不潔。無法回收絲線。裁定予以終結。」"
+      },
+      {
+        "key": "SHERMA_CORAL_NOBENCH",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "紅衣姑娘，看見面前這座聖像了嗎？我以前也見過類似的，是朝聖路上的好路標。\n\n只要我們對著它歌唱，神奇的聖椅就會從地裡冒出來供我們歇息！多神奇啊！\n\n喚醒長椅的不是歌聲，得付念珠才行。\n\n沒有念珠，椅子就不會升起。我在紡絡的路上遇到過相似的機關，這座王國從不輕易賜予安歇之地。",
+        "new": "紅衣姑娘，看見面前這聖像了嗎？我以前也見過類似的，是朝聖路上的好路標。 \n\n只要我們對著它歌唱，神奇的聖椅就會從地裡冒出來供我們歇息！多神奇啊！ \n\n恐怕喚醒長椅的不是歌聲，得付念珠才行。 \n\n我在紡絡的路上曾遇到過類似的機關，看來王國從不輕易賜予安歇之地。"
+      },
+      {
+        "key": "SHOP_ITEM_FURNISHING_GRAMAPHONE_DESC",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "聖堡曾打造過一些精妙的機械，其中數這件是最最傑出的！據說是某個藏在高處的詭異爬行傢伙寄來的，現在只賣給您！聖堡出品過許多精妙絕倫的機械，這一件無疑是其中的佼佼者！聽說是躲在高處的某個古怪爬行傢伙送過來的，特地指名要賣給您呢！",
+        "new": "聖堡出品過許多精妙絕倫的機械，這一件無疑是其中的佼佼者！聽說是躲在高處的某個古怪爬行傢伙送過來的，特地指名要賣給您呢！"
+      },
+      {
+        "key": "SMEEBUG_LODESTONE_DEATH",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "呼……呼……他下手……可真狠……\n\n老蟲子，快說。磁石指向哪裡？我還來得及趕在你家大王之前奪下寶物。\n\n呃……好……你還真是鐵了心啊。孵育崖。那地方從前就是這麼叫的。外海深處有一連串嶙峋的島嶼，群島盡處就是那座高崖。\n\n你家大王的船隊也會趕往那裡。不過，他們的船又大又慢，而且未必能順利解讀磁石……\n\n沒錯，小傢伙。你看得明白，也一定能追上他們……我知道……\n\n去吧，把寶物奪走。讓這片海域不再受大王折磨，也讓我……好好睡上一覺……",
+        "new": "呼……呼……他下手……可真狠……\n\n老蟲子，快些告訴我。磁石指向哪裡？我還來得及趕在你家大王之前奪下寶物。\n\n呃……好……你還真是鐵了心啊。孵育崖。那地方從前就是這麼叫的。外海深處有一連串嶙峋的島嶼，群島盡處就是那座高崖。\n\n你家大王的船隊也會趕往那裡。不過，他們的船又大又慢，而且未必能順利解讀磁石……\n\n沒錯，小傢伙。你看得明白，也一定能追上他們……我知道……\n\n去吧，把寶物奪走。讓這片海域不再受大王折磨，也讓我……好好睡上一覺……"
+      },
+      {
+        "key": "TAVERN_DICE_REFUSE_REPEAT",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "趕緊給我消失，陸地來的爬蟲！帶著你從我們這兒贏走的那堆亮閃閃的念珠，得意去吧！",
+        "new": "趕緊給我消失，陸地來的爬蟲！帶著你從我們這裡贏走的那堆亮閃閃的念珠，得意去吧！"
+      },
+      {
+        "key": "TAVERN_MOLLUSC_MEET",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "啊……滾開，你這吸血蟲！等我樂意了，自然會付帳。讓我安靜想會兒心事……順便再給我端點爛酒上來。\n\n女士，你把我當成老闆了。我是來這片海上遊歷的，或許你也一樣。\n\n哈！我？去那片受詛咒的海上遊歷？那我寧可淹死在酒裡，雖說這裡的酒也實在是很難喝。",
+        "new": "啊……滾開，你這吸血蟲！等我樂意了，自然會付帳。讓我安靜想想心事……順便再給我端點爛酒上來。\n\n女士，你把我當成老闆了。我是來這片海上遊歷的，或許你也一樣。\n\n哈！我？去那片受詛咒的海上遊歷？那我寧可淹死在酒裡，雖說這裡的酒也實在是很難喝。"
+      },
+      {
+        "key": "UI_MENU_EXTRA_SOS_DESC",
+        "lang": "ZH_TW",
+        "type": "modified",
+        "old": "發售時間：2026 年 12 月\n\n航行於浩瀚古老的大海，探索海面與水下的世界。\n\n新區域 - 探訪紡絡那片被遺忘的大海，探索受風暴詛咒的島嶼、劫掠者盤踞的堡壘，以及覆滿海藻的洞窟。\n\n新頭目 - 與凶悍的海盜、水中強敵，以及來自海洋最深處的巨獸交戰。\n\n新配樂 - 縈繞不絕的全新主題曲，以及高潮迭起、氣勢磅礴的戰鬥配樂。\n\n新紋章 - 駕馭遠航者的力量。先刺穿對手，再使出撕裂斬擊。\n\n新工具 - 一整套取材於海洋的新工具，充實你的工具箱。",
+        "new": "發售時間：2026 年 12 月\n\n航行於浩瀚古老的大海，探索海面與水下的世界。\n\n新區域 - 探訪紡絡那片被遺忘的大海，探索受風暴詛咒的島嶼、劫掠者盤踞的堡壘，以及覆滿海藻的洞窟。\n\n新頭目 - 與凶悍的海盜、水中強敵，以及來自海洋最深處的巨獸交戰。\n\n新配樂 - 縈繞不絕的全新主題曲，高潮迭起、氣勢磅礴的戰鬥配樂。\n\n新紋章 - 駕馭遠航者的力量。先刺穿對手，再使出撕裂斬擊。\n\n新工具 - 一整套取材於海洋的新工具，充實你的工具箱。"
+      }
+    ]
+  },
+  {
     "commit": "c829d20",
     "date": "2026-12-14",
     "message": "1.1.33404",
