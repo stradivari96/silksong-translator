@@ -3,3 +3,4 @@ HollowKnightSilksongDecryptorEncryptor.zip-10-1-0-1757065610/
 node_modules/
 dist/
 venv/
+__pycache__/
