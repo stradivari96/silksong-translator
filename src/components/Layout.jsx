@@ -71,7 +71,7 @@ const Layout = ({ children, darkMode, toggleDarkMode, page, setPage }) => {
           <a className="font-normal mx-1" href="https://www.xiang.dev/about">
             Xiang Chen
           </a>
-          | Patch 1.1.33404
+          | Patch 1.1.33502
         </p>
       </footer>
     </div>
