@@ -11,7 +11,7 @@ npm start
 
 ## Exporting assets
 
-In Claude Code, `/update-assets` does the whole update. By hand:
+Ask your coding agent to follow `.agents/skills/update-assets/SKILL.md`, which does the whole update. By hand:
 
 ```
 python -m venv venv
