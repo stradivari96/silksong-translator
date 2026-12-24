@@ -6,7 +6,8 @@
   "dependencies": {
     "prop-types": "^15.8.1",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "write-excel-file": "^4.1.23"
   },
   "keywords": [
     "react",

@@ -6,10 +6,27 @@ const LANGS = ["DE", "EN", "ES", "FR", "IT", "JA", "KO", "PT", "RU", "ZH", "ZH_T
 
 const TextDump = () => {
   const [selectedLang, setSelectedLang] = useState("EN");
+  const [isExporting, setIsExporting] = useState(false);
+  const [exportFailed, setExportFailed] = useState(false);
   const rows = useMemo(() => {
     const data = AllText[selectedLang] || {};
     return Object.entries(data);
   }, [selectedLang]);
+
+  const handleExport = async () => {
+    setIsExporting(true);
+    setExportFailed(false);
+    try {
+      // Loaded on demand, only the export needs the xlsx library
+      const { exportXlsx } = await import("../exportXlsx");
+      await exportXlsx(AllText, LANGS);
+    } catch (error) {
+      console.error(error);
+      setExportFailed(true);
+    } finally {
+      setIsExporting(false);
+    }
+  };
 
   return (
     <div>
@@ -33,9 +50,26 @@ const TextDump = () => {
           })}
       </div>
 
-      <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
-        {rows.length} variable{rows.length !== 1 ? "s" : ""}
-      </p>
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+        <p className="text-sm text-gray-500 dark:text-gray-400">
+          {rows.length} variable{rows.length !== 1 ? "s" : ""}
+        </p>
+        <div className="flex items-center gap-2">
+          {exportFailed && (
+            <span role="alert" className="text-sm text-red-600 dark:text-red-400">
+              Export failed
+            </span>
+          )}
+          <button
+            onClick={handleExport}
+            disabled={isExporting}
+            title="Download all languages, one sheet each"
+            className="px-3 py-1.5 rounded-full text-sm transition-colors bg-gray-300 dark:bg-gray-700 hover:opacity-75 disabled:opacity-50"
+          >
+            {isExporting ? "Exporting..." : "Export XLSX"}
+          </button>
+        </div>
+      </div>
 
       <div className="overflow-x-auto rounded-lg border border-gray-300 dark:border-gray-600 shadow-sm">
         <table className="w-full text-sm border-collapse bg-white dark:bg-gray-800">
