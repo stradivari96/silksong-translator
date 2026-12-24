@@ -5,6 +5,19 @@ from pathlib import Path
 # The file lived at two paths across git history
 PATHS = ["src/all_text.json", "src/pages/all_text.json"]
 
+# Commits where the text changed because of our own parsing, not the game.
+# They are left out of the changelog.
+SKIP = {
+    "ef141f8",  # Turned <hpage>, <page=S>... into line breaks
+    "1023662",  # Stopped including the Deprecated sheet
+}
+
+# Commits that fix wrong text from the version before them. They are merged into
+# that version, so it shows the right text from the start.
+MERGE_INTO_PREVIOUS = {
+    "f6d34ed",  # BAY_* keys took the text of the Song sheet
+}
+
 
 def run(args):
     return subprocess.run(args, capture_output=True, text=True, encoding="utf-8")
@@ -57,10 +70,20 @@ if __name__ == "__main__":
     print(f"Found {len(commits)} commits touching all_text.json")
 
     changelog = []
+    fix_hash = None  # newest fix waiting to be merged into an older version
     for i, commit in enumerate(commits[:-1]):
         newer = commit
         older = commits[i + 1]
-        new_data = get_json_at(newer["hash"])
+        short = newer["hash"][:7]
+        if short in SKIP:
+            print(f"  {short} {newer['message']}: skipped, parsing change")
+            continue
+        if short in MERGE_INTO_PREVIOUS:
+            print(f"  {short} {newer['message']}: merged into the previous version")
+            fix_hash = fix_hash or newer["hash"]
+            continue
+        new_data = get_json_at(fix_hash or newer["hash"])
+        fix_hash = None
         old_data = get_json_at(older["hash"])
         if new_data is None or old_data is None:
             print(f"  Skipping {newer['hash'][:7]} (could not load file)")
